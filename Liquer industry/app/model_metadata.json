@@ -1,0 +1,20 @@
+{
+  "model_type": "RandomForestRegressor",
+  "version": "1.0",
+  "features": {
+    "categorical": [
+      "Gender",
+      "Alcohol_Type",
+      "Store_Type"
+    ],
+    "numeric": [
+      "Bottle_Volume_ml",
+      "Pack_Size"
+    ]
+  },
+  "performance": {
+    "MAE": 5875.812175237175,
+    "RMSE": 7452.373752693853,
+    "R2": 0.1419186060050892
+  }
+}
